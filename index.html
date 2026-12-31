@@ -542,7 +542,14 @@
 
         // Environment setup
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'badminton-tournament-app';
-        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const firebaseConfig = {
+            apiKey: "AIzaSyA4P3sVQtSt7FE0AruPqDIn39XhJ1G4Ql8",
+            authDomain: "bpl-2027-3d70d.firebaseapp.com",
+            projectId: "bpl-2027-3d70d",
+            storageBucket: "bpl-2027-3d70d.firebasestorage.app",
+            messagingSenderId: "1063575600213",
+            appId: "1:1063575600213:web:3a9752cd28a8ebb547a8dc"
+        };
         const ORGANIZER_WHATSAPP_NUMBER = '919500152711';
         const ANNOUNCEMENT_GROUP_INVITE_URL = '';
         const ORGANIZER_UPI_ID = 'vibhor1611@okicici';

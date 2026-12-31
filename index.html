@@ -228,7 +228,7 @@
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white rounded-xl border border-slate-200/80 p-3">
                             <div class="text-xs">
                                 <span class="text-slate-500 font-medium">Organizer UPI ID:</span>
-                                <span id="upi-id-text" class="font-mono font-bold text-slate-900 ml-1">sunriseshuttlers@upi</span>
+                                <span id="upi-id-text" class="font-mono font-bold text-slate-900 ml-1">vibhor1611@okicici</span>
                             </div>
                             <div class="flex flex-wrap gap-2">
                                 <button type="button" id="btn-copy-upi"
@@ -373,69 +373,70 @@
                         </div>
                     </div>
                 </div>
-            </div>
 
-            <!-- Controls & Table Card -->
-            <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
-                <div class="p-4 sm:p-5 border-b border-slate-100 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
-                    <div class="flex flex-col sm:flex-row gap-3 flex-1">
-                        <div class="relative flex-1 max-w-md">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/></svg>
-                            <input type="text" id="search-input" placeholder="Search player, city, or phone..."
-                                class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                <!-- Controls & Table Card -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
+                    <div class="p-4 sm:p-5 border-b border-slate-100 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between">
+                        <div class="flex flex-col sm:flex-row gap-3 flex-1">
+                            <div class="relative flex-1 max-w-md">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/></svg>
+                                <input type="text" id="search-input" placeholder="Search player, city, or phone..."
+                                    class="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                            </div>
+                            <select id="filter-category"
+                                class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                                <option value="ALL">All Categories</option>
+                                <option value="Open Doubles">Open Doubles</option>
+                                <option value="Singles U19">Singles U19</option>
+                            </select>
                         </div>
-                        <select id="filter-category"
-                            class="px-3.5 py-2 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
-                            <option value="ALL">All Categories</option>
-                            <option value="Open Doubles">Open Doubles</option>
-                            <option value="Singles U19">Singles U19</option>
-                        </select>
+                        <div class="flex flex-wrap gap-2">
+                            <button id="btn-export-csv"
+                                class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+                                Export CSV
+                            </button>
+                            <button id="btn-open-qr" type="button"
+                                class="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg>
+                                Share QR
+                            </button>
+                            <button id="btn-lock-dashboard" type="button"
+                                class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold px-3.5 py-2 rounded-xl transition-colors shrink-0">
+                                Lock
+                            </button>
+                        </div>
                     </div>
-                    <button id="btn-export-csv"
-                        class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors shrink-0">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
-                        Export CSV
-                    </button>
-                    <button id="btn-open-qr" type="button"
-                        class="inline-flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-colors shrink-0">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg>
-                        Share QR
-                    </button>
-                    <button id="btn-lock-dashboard" type="button"
-                        class="inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-semibold px-3.5 py-2 rounded-xl transition-colors shrink-0">
-                        Lock
-                    </button>
-                </div>
 
-                <!-- Responsive Table -->
-                <div class="overflow-x-auto">
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="bg-slate-50 border-b border-slate-200/80 text-xs font-semibold uppercase tracking-wider text-slate-500">
-                                <th class="py-3 px-4 sm:px-5">#</th>
-                                <th class="py-3 px-4">Category</th>
-                                <th class="py-3 px-4">Player(s)</th>
-                                <th class="py-3 px-4">City</th>
-                                <th class="py-3 px-4">Primary Contact</th>
-                                <th class="py-3 px-4">Secondary Contact</th>
-                                <th class="py-3 px-4">Payment</th>
-                                <th class="py-3 px-4">Verified</th>
-                                <th class="py-3 px-4 sm:px-5 text-right">Action</th>
-                            </tr>
-                        </thead>
-                        <tbody id="entries-tbody" class="divide-y divide-slate-100 text-sm"></tbody>
-                    </table>
-                </div>
-
-                <!-- Empty State -->
-                <div id="empty-state" class="py-12 px-4 text-center">
-                    <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                    <!-- Responsive Table -->
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-50 border-b border-slate-200/80 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                                    <th class="py-3 px-4 sm:px-5">#</th>
+                                    <th class="py-3 px-4">Category</th>
+                                    <th class="py-3 px-4">Player(s)</th>
+                                    <th class="py-3 px-4">City</th>
+                                    <th class="py-3 px-4">Primary Contact</th>
+                                    <th class="py-3 px-4">Secondary Contact</th>
+                                    <th class="py-3 px-4">Payment</th>
+                                    <th class="py-3 px-4">Confirm / Status</th>
+                                    <th class="py-3 px-4 sm:px-5 text-right">Reject</th>
+                                </tr>
+                            </thead>
+                            <tbody id="entries-tbody" class="divide-y divide-slate-100 text-sm"></tbody>
+                        </table>
                     </div>
-                    <p class="text-sm font-semibold text-slate-700">No entries found</p>
-                    <p class="text-xs text-slate-500 mt-1">Submitted registrations will appear here automatically.</p>
+
+                    <!-- Empty State -->
+                    <div id="empty-state" class="py-12 px-4 text-center">
+                        <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+                        </div>
+                        <p class="text-sm font-semibold text-slate-700">No entries found</p>
+                        <p class="text-xs text-slate-500 mt-1">Submitted registrations will appear here automatically.</p>
+                    </div>
                 </div>
-            </div>
             </div>
         </section>
 
@@ -543,9 +544,7 @@
         const appId = typeof __app_id !== 'undefined' ? __app_id : 'badminton-tournament-app';
         const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
         const ORGANIZER_WHATSAPP_NUMBER = '919500152711';
-        // Paste your WhatsApp group invite link below (e.g., https://chat.whatsapp.com/XXXXXXXXXXXX)
         const ANNOUNCEMENT_GROUP_INVITE_URL = '';
-        // Update these with your actual UPI ID and category entry fees (in INR)
         const ORGANIZER_UPI_ID = 'vibhor1611@okicici';
         const ORGANIZER_PIN = '2027';
         const CATEGORY_FEES = {
@@ -625,7 +624,6 @@
                 const entriesCol = collection(db, 'artifacts', appId, 'public', 'data', 'entries');
                 onSnapshot(entriesCol, (snapshot) => {
                     entries = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
-                    // Sort newest first in JS memory
                     entries.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
                     updateDashboard();
                 }, (error) => {
@@ -643,21 +641,57 @@
                 viewDashboard.classList.add('hidden');
                 tabRegister.classList.add('bg-white', 'text-emerald-900', 'shadow-sm');
                 tabRegister.classList.remove('text-emerald-100', 'hover:text-white');
+                tabRegister.setAttribute('aria-selected', 'true');
                 tabDashboard.classList.remove('bg-white', 'text-emerald-900', 'shadow-sm');
                 tabDashboard.classList.add('text-emerald-100', 'hover:text-white');
+                tabDashboard.setAttribute('aria-selected', 'false');
             } else {
                 viewRegister.classList.add('hidden');
                 viewDashboard.classList.remove('hidden');
                 tabDashboard.classList.add('bg-white', 'text-emerald-900', 'shadow-sm');
                 tabDashboard.classList.remove('text-emerald-100', 'hover:text-white');
+                tabDashboard.setAttribute('aria-selected', 'true');
                 tabRegister.classList.remove('bg-white', 'text-emerald-900', 'shadow-sm');
                 tabRegister.classList.add('text-emerald-100', 'hover:text-white');
+                tabRegister.setAttribute('aria-selected', 'false');
                 syncDashboardLockUI();
                 if (isDashboardUnlocked) {
                     updateDashboard();
                 }
             }
         }
+
+        // Tab & navigation click listeners
+        tabRegister.addEventListener('click', () => switchTab('register'));
+        tabDashboard.addEventListener('click', () => switchTab('dashboard'));
+        document.getElementById('btn-view-dashboard').addEventListener('click', () => switchTab('dashboard'));
+
+        // Category card selection listeners
+        document.querySelectorAll('input[name="category"]').forEach(radio => {
+            radio.addEventListener('change', () => {
+                const isDoubles = radio.value === 'Open Doubles';
+                if (isDoubles) {
+                    doublesInputs.classList.remove('hidden');
+                    singlesInput.classList.add('hidden');
+                    cardDoubles.classList.add('border-emerald-600', 'bg-emerald-50/60');
+                    cardDoubles.classList.remove('border-slate-200', 'bg-white');
+                    cardDoubles.querySelector('.radio-dot').classList.remove('hidden');
+                    cardSingles.classList.remove('border-emerald-600', 'bg-emerald-50/60');
+                    cardSingles.classList.add('border-slate-200', 'bg-white');
+                    cardSingles.querySelector('.radio-dot').classList.add('hidden');
+                } else {
+                    doublesInputs.classList.add('hidden');
+                    singlesInput.classList.remove('hidden');
+                    cardSingles.classList.add('border-emerald-600', 'bg-emerald-50/60');
+                    cardSingles.classList.remove('border-slate-200', 'bg-white');
+                    cardSingles.querySelector('.radio-dot').classList.remove('hidden');
+                    cardDoubles.classList.remove('border-emerald-600', 'bg-emerald-50/60');
+                    cardDoubles.classList.add('border-slate-200', 'bg-white');
+                    cardDoubles.querySelector('.radio-dot').classList.add('hidden');
+                }
+                syncPaymentUI();
+            });
+        });
 
         function syncDashboardLockUI() {
             if (isDashboardUnlocked) {
@@ -697,7 +731,6 @@
             const halfFee = Math.round(totalFee / 2);
             const balanceFee = totalFee - halfFee;
             const payableNow = selectedPlan === 'full' ? totalFee : halfFee;
-            const remainingBalance = selectedPlan === 'full' ? 0 : balanceFee;
 
             document.getElementById('half-fee-hint').textContent = `₹${halfFee} now • ₹${balanceFee} balance`;
             document.getElementById('full-fee-hint').textContent = `₹${totalFee} now • ₹0 balance`;
@@ -752,7 +785,6 @@
             formError.classList.add('hidden');
         }
 
-        // Basic phone validation (at least 10 digits)
         function isValidPhone(phone) {
             const digits = phone.replace(/\D/g, '');
             return digits.length >= 10 && digits.length <= 15;
@@ -819,7 +851,6 @@
                 createdAtMs: Date.now()
             };
 
-            // Loading state
             submitBtn.disabled = true;
             submitText.textContent = "Submitting...";
             submitSpinner.classList.remove('hidden');
@@ -832,17 +863,14 @@
                         createdAt: serverTimestamp()
                     });
                 } else {
-                    // Fallback in-memory
                     entries.unshift({ id: 'local-' + Date.now(), ...newEntry });
                     updateDashboard();
                 }
 
-                // Show Confirmation Card
                 document.getElementById('conf-secondary').textContent = newEntry.secondaryPhone;
                 document.getElementById('conf-fee').textContent = `₹${newEntry.entryFee}`;
                 document.getElementById('conf-paid-due').textContent = `Paid ₹${newEntry.amountPaid} • Due ₹${newEntry.balanceDue}`;
 
-                // Build pre-filled WhatsApp notification link for the organizer
                 const waMessage = [
                     '*Badminton Premier League 3.0 (2027) — New Registration*',
                     `• *Category:* ${newEntry.category}`,
@@ -857,7 +885,6 @@
                 const waBtn = document.getElementById('btn-whatsapp-notify');
                 waBtn.href = `https://wa.me/${ORGANIZER_WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
 
-                // Show Announcement Group invite button if configured
                 const groupBtn = document.getElementById('btn-whatsapp-group');
                 if (ANNOUNCEMENT_GROUP_INVITE_URL) {
                     groupBtn.href = ANNOUNCEMENT_GROUP_INVITE_URL;
@@ -869,7 +896,6 @@
                 formContainer.classList.add('hidden');
                 confirmationCard.classList.remove('hidden');
                 form.reset();
-                // Reset radio visual state to Open Doubles
                 document.querySelector('input[name="category"][value="Open Doubles"]').dispatchEvent(new Event('change'));
             } catch (err) {
                 console.error("Error saving entry:", err);
@@ -934,6 +960,19 @@
                 tr.innerHTML = `
                     <td class="py-3.5 px-4 sm:px-5 text-slate-400 font-medium">${index + 1}</td>
                     <td class="py-3.5 px-4 whitespace-nowrap">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold border ${badgeClass}">
+                            ${escapeHtml(entry.category)}
+                        </span>
+                    </td>
+                    <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">${escapeHtml(entry.playersDisplay)}</td>
+                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">${escapeHtml(entry.city)}</td>
+                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap font-mono text-xs">${escapeHtml(entry.primaryPhone)}</td>
+                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap font-mono text-xs">${escapeHtml(entry.secondaryPhone)}</td>
+                    <td class="py-3.5 px-4 whitespace-nowrap text-xs">
+                        <div class="font-semibold text-slate-800">Paid ₹${escapeHtml(entry.amountPaid ?? entry.entryFee ?? '-')} • ${escapeHtml(entry.paymentPlan || '')}</div>
+                        <div class="text-slate-500">Total ₹${escapeHtml(entry.entryFee || '-')} • Due ₹${escapeHtml(entry.balanceDue ?? 0)}</div>
+                    </td>
+                    <td class="py-3.5 px-4 whitespace-nowrap">
                         <div class="flex items-center gap-1.5">
                             <button data-id="${entry.id}" data-verified="${entry.verified ? 'true' : 'false'}"
                                 class="btn-verify px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
@@ -951,27 +990,9 @@
                             </a>` : ''}
                         </div>
                     </td>
-                    <td class="py-3.5 px-4 font-semibold text-slate-900 whitespace-nowrap">${escapeHtml(entry.playersDisplay)}</td>
-                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">${escapeHtml(entry.city)}</td>
-                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap font-mono text-xs">${escapeHtml(entry.primaryPhone)}</td>
-                    <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap font-mono text-xs">${escapeHtml(entry.secondaryPhone)}</td>
-                    <td class="py-3.5 px-4 whitespace-nowrap text-xs">
-                        <div class="font-semibold text-slate-800">Paid ₹${escapeHtml(entry.amountPaid ?? entry.entryFee ?? '-')} • ${escapeHtml(entry.paymentPlan || '')}</div>
-                        <div class="text-slate-500">Total ₹${escapeHtml(entry.entryFee || '-')} • Due ₹${escapeHtml(entry.balanceDue ?? 0)}</div>
-                    </td>
-                    <td class="py-3.5 px-4 whitespace-nowrap">
-                        <button data-id="${entry.id}" data-verified="${entry.verified ? 'true' : 'false'}"
-                            class="btn-verify px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
-                                entry.verified
-                                    ? 'bg-emerald-50 text-emerald-700 border-emerald-200 hover:bg-emerald-100'
-                                    : 'bg-amber-50 text-amber-700 border-amber-200 hover:bg-amber-100'
-                            }">
-                            ${entry.verified ? 'Verified' : 'Verify'}
-                        </button>
-                    </td>
                     <td class="py-3.5 px-4 sm:px-5 text-right whitespace-nowrap">
                         <button data-id="${entry.id}" data-name="${escapeHtml(entry.playersDisplay)}"
-                            class="btn-delete text-rose-500 hover:text-rose-700 hover:bg-rose-50 p-1.5 rounded-lg transition-colors" title="Delete entry">
+                            class="btn-delete text-rose-500 hover:text-rose-700 hover:bg-rose-50 p-1.5 rounded-lg transition-colors" title="Reject / Delete entry">
                             <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
                         </button>
                     </td>
@@ -979,7 +1000,6 @@
                 entriesTbody.appendChild(tr);
             });
 
-            // Attach delete modal listeners
             document.querySelectorAll('.btn-delete').forEach(btn => {
                 btn.addEventListener('click', () => {
                     deleteTargetId = btn.dataset.id;
@@ -988,7 +1008,6 @@
                 });
             });
 
-            // Attach verify toggle listeners
             document.querySelectorAll('.btn-verify').forEach(btn => {
                 btn.addEventListener('click', async () => {
                     const id = btn.dataset.id;
@@ -1004,7 +1023,6 @@
                             updateDashboard();
                         }
 
-                        // When organizer confirms payment, open WhatsApp to notify payer's primary number
                         if (nextVerified && entry) {
                             const waUrl = buildPlayerConfirmationWaUrl(entry);
                             window.open(waUrl, '_blank', 'noopener,noreferrer');
